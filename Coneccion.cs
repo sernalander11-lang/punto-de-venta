@@ -8,7 +8,7 @@ using System.Windows.Forms;
 
 namespace Punto
 {
-    internal class Coneccion
+    public class Coneccion
     {
         private readonly string cadena;
         public Coneccion()
