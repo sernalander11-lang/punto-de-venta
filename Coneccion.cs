@@ -13,7 +13,7 @@ namespace Punto
         private readonly string cadena;
         public Coneccion()
         {
-            cadena = "Server=localhost;Database=PuntoDB;Uid=root;Pwd=;Port=3306;SslMode=none;";
+            cadena = "Server=localhost;Database=PuntoDB;Uid=root;Pwd=;Port=3306;";
         }
         public MySqlConnection ObtenerConexion()
         {
